@@ -1,0 +1,59 @@
+9 - jump land
+
+21 - floor recovery
+27 - air recovery
+
+33 - jump start
+34 - jump up
+35 - jump fwd
+36 - jump back
+37 - jump up fall
+38 - jump fwd fall
+39 - jump back fall
+40 - super jump start
+41 - super jump up
+42 - super jump fwd
+43 - super jump back
+44 - double jump up
+45 - double jump fwd
+46 - double jump back
+47 - jump up top
+48 - jump fwd top
+49 - air dash fwd
+50 - air dash back
+51 - air turn (?)
+52 - jump back top
+
+65 - air flight + up
+66 - air flight + fwd+up
+67 - air flight + fwd
+68 - air flight + fwd+down
+69 - air flight + down
+70 - air flight + back+down
+71 - air flight + back
+72 - air flight + back+up
+73 - pursuit flight - fwd+up
+74 - pursuit flight - fwd
+75 - pursuit flight - fwd+down
+76 - pursuit flight - down+fwd
+77 - pursuit flight - down+bck
+78 - pursuit flight - bck+down
+79 - pursuit flight - bck
+80 - pursuit flight - bck+up
+
+95 - ground flight dash fwd
+
+97 - air flight start
+98 - ground flight start
+99 - ground flight + fwd start
+
+101 - crouch flight
+102 - crouch flight + back start
+103 - ground flight + back start
+104 - ground flight dash stop
+
+1281 - intro
+1287 - intro (?)
+1297 - winpose
+
+1943 - continuous dash fwd, zenia's aracna

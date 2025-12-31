@@ -1,0 +1,118 @@
+Heart -30  66
+Saki -30  66
+Kamui -20  45
+Konoha -20  50
+Maori -30  62
+Mei-Fang -30  60
+Lilica -25  50
+Lieselotte -28  54
+Yoriko -30  66
+Kira -90  180
+Fiona -27  60
+Mildred -30  66
+Petra -30  60
+Zenia -20  50
+Angelia -20  50
+Elsa -30  60
+Clarice -30  60
+Catherine -70  200
+Dorothy -19  50
+
+Bytes 1-6 Attack Parameters (Does not specify knockdown, maybe in the hitbox?)
+	Byte 1 Unknown
+	Byte 2 Hit Type
+		Bit 2 Unknown (Idle?)
+		Bit 3 Air Unblockable
+		Bit 4 Low
+		Bit 5 Overhead
+		Bit 8 Unknown (Idle?)
+	Byte 3 Hit Type?
+	Byte 4  Attack Type
+		Bit 2 Grab Frame
+	Byte 5 Unknown
+	Byte 6 Unknown
+Bytes 7-8 Frame Time
+Byte 9 Grab Damage (x100)
+Byte 10 Unknown
+Bytes 11-12 Playsnd
+Byte 13-14 Unknown, playsnd related? 
+Byte 15-16 X Velocity (/100)
+Byte 17-18 Y Velocity (/100)
+25-28 Unknown, appears in walk fwd
+
+Heart
+Normal 		00 00 01 00 00 00
+Low Normal 	00 10 01 00 01 00
+Normal		00 00 01 00 01 00
+Normal		00 00 01 00 01 00
+Low Normal	00 10 01 00 01 00
+Normal		00 00 01 01 01 00
+Air Unblockable 00 20 01 01 01 00
+Low, Knockdown  00 10 01 00 01 00
+Jump Normal	00 08 01 00 01 00
+Jump Normal	00 08 01 00 01 00
+Jump Normal	00 08 01 00 01 00
+Jump Normal	00 08 01 01 01 00
+Jump Normal	00 08 01 01 01 00
+
+Kira
+Normal		00 00 01 00 00 00
+Normal		00 00 01 00 02 00
+Normal Bounce	00 20 01 01 00 00
+Air Unblockable	00 20 00 00 02 00
+Air Unblockable	00 00 01 01 00 00
+Air Unblockable 00 20 01 01 00 00
+Low Knockdown	00 30 00 00 02 00
+Jump Normal	00 08 01 00 00 00
+Jump Normal	00 08 01 00 00 00
+Jump Normal	00 08 01 00 00 00
+Jump Normal	00 08 08 06 00 00
+AA Grab		00 38 09 06 00 00
+
+Fiona
+6B Overhead	00 08 01 00 01 00
+
+5B
+0000 0
+FFFC -4
+
+01E0 480
+FFD0 -48
+
+5C
+FFD8 -40
+0004 4
+
+0100 256
+FFE7 -25
+
+0040 64
+FFFC -4
+
+6C
+FF88 -120
+0006 6
+
+0000 0
+0190 400
+
+0000 0
+0320 800
+
+0000 0
+FE70 -400
+
+0000 0
+FFE0 -32
+
+Jump back after throw
+FE20 -480
+0000 0
+0578 1400
+
+Jump back after throw2
+FE20 -480
+0000 0
+03E8 1000
+FB50 -1200
+

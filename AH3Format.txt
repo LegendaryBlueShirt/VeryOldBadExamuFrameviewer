@@ -1,0 +1,31 @@
+Bytes 1-6 Attack Parameters (Does not specify knockdown, maybe in the hitbox?)
+	Byte 1 Unknown
+	Byte 2 Hit Type
+		Bit 7 Special Cancel	0x80
+		Bit 6 Unknown (Idle?)	0x40
+		Bit 5 Air Unblockable	0x20
+		Bit 4 Low		0x10
+		Bit 3 Overhead		0x08
+		Bit 0 Recovering	0x01
+	Byte 3 Move State
+		Bit 4 Counterhit	0x10
+	Byte 4  Attack Type
+		Bit 7 No Burst		0x80
+		Bit 6 Grab Frame	0x40
+		Bit 1 Unclashable	0x02
+	Byte 5 Unknown
+	Byte 6 Unknown
+Bytes 11-12 Frame Time
+Byte 13 Grab Damage (x100)
+Byte 14 Unknown
+Bytes 15-16 Playsnd
+Byte 17-18 Unknown, playsnd related? 
+Byte 19-20 X Velocity (/100)
+Byte 21-22 Y Velocity (/100)
+27-28 Unknown
+29-30 Unknown
+31-32 Unknown
+
+1 2 3 4 5 6 7 8
+
+7 6 5 4 3 2 1 0

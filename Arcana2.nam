@@ -1,0 +1,246 @@
+0,Anim 0000 - Standing
+1,Anim 0001 - Turning
+2,Anim 0002 - Crouch Turning
+3,Anim 0003 - Crouching
+4,Anim 0004 - Stand to Crouch Transition
+5,Anim 0005 - Crouch to Stand Transition
+6,Anim 0006 - Walk Forward
+7,Anim 0007 - Walk Back
+8,Anim 0008 - Jump Land
+
+16,Anim 0016 - Dash Forward
+17,Anim 0017 - Dash Stop
+18,Anim 0018 - Dash Back
+
+20,Anim 0020 - Floor Recovery
+22,Anim 0022 - Wall Recovery
+
+26,Anim 0026 - Air Recovery
+27,Anim 0027 - Air Recovery Forward
+28,Anim 0028 - Air Recovery Back
+
+32,Anim 0032 - Jump Start
+33,Anim 0033 - Jump Up
+34,Anim 0034 - jump fwd
+35,Anim 0035 - jump back
+36,Anim 0036 - jump up fall
+37,Anim 0037 - jump fwd fall
+38,Anim 0038 - jump back fall
+39,Anim 0039 - Super Jump Start
+40,Anim 0040 - super jump up
+41,Anim 0041 - super jump fwd
+42,Anim 0042 - super jump back
+43,Anim 0043 - double jump up
+44,Anim 0044 - double jump fwd
+45,Anim 0045 - double jump back
+46,Anim 0046 - jump up top
+47,Anim 0047 - jump fwd top
+48,Anim 0048 - air dash fwd
+49,Anim 0049 - air dash back
+50,Anim 0050 - air turn (?)
+51,Anim 0051 - jump back top
+
+64,Anim 0064 - Air flight + up
+65,Anim 0065 - Air flight + fwd+up
+66,Anim 0066 - Air flight + fwd
+67,Anim 0067 - Air flight + fwd+down
+68,Anim 0068 - Air flight + down
+69,Anim 0069 - Air flight + back+down
+70,Anim 0070 - Air flight + back
+71,Anim 0071 - Air flight + back+up
+72,Anim 0072 - Homing - fwd+up
+73,Anim 0073 - Homing - fwd
+74,Anim 0074 - Homing - fwd+down
+75,Anim 0075 - Homing - down+fwd
+76,Anim 0076 - Homing - down+bck
+77,Anim 0077 - Homing - bck+down
+78,Anim 0078 - Homing - bck
+79,Anim 0079 - Homing - bck+up
+
+96,Anim 0096 - Air flight start
+97,Anim 0097 - Ground flight start
+98,Anim 0098 - Ground flight + fwd start
+100,Anim 0100 - Crouch flight
+101,Anim 0101 - Crouch flight + back start
+102,Anim 0102 - Ground flight + back start
+103,Anim 0103 - Ground flight dash stop
+
+128,Anim 0128 - Standing Weak attack
+129,Anim 0129 - Standing Weak+fwd attack
+130,Anim 0130 - Crouching Weak attack
+131,Anim 0131 - Crouching Weak+fwd attack
+132,Anim 0132 - Standing Medium attack
+133,Anim 0133 - Standing Medium+fwd attack
+134,Anim 0134 - Crouching Medium attack
+135,Anim 0135 - Crouching Medium+fwd attack
+136,Anim 0136 - Standing Strong attack
+138,Anim 0138 - Crouching Strong attack
+
+144,Anim 0144 - Jumping Weak attack
+145,Anim 0145 - Jumping back+up Weak attack
+146,Anim 0146 - Jumping Medium attack
+147,Anim 0147 - Jumping back+up Medium attack
+148,Anim 0148 - Jumping Strong attack
+149,Anim 0149 - Jumping back+up Strong attack
+
+151,Anim 0151 - Jumping fwd+dwn Strong attack
+159,Anim 0159 - Throw Attempt
+160,Anim 0160 - Throw Attempt Fwd
+162,Anim 0162 - Throw Teched
+163,Anim 0163 - Throw Success
+164,Anim 0164 - Throw Success Fwd
+165,Anim 0165 - Air Throw Attempt
+167,Anim 0167 - Air Throw Teched
+168,Anim 0168 - Air Throw Success
+169,Anim 0169 - Air Throw Success(?)
+
+172,Anim 0172 - Throw frame
+173,Anim 0173 - Throw Fwd frame
+176,Anim 0176 - Crouching Strong+fwd attack
+177,Anim 0177 - Crouching Strong+fwd attack charged
+178,Anim 0178 - Standing Strong+fwd attack
+179,Anim 0179 - Standing Strong+fwd attack charged
+
+224,Anim 0224 - Standing Block start
+225,Anim 0225 - Standing Block end
+226,Anim 0226 - Standing Block
+227,Anim 0227 - Standing Block gethit
+228,Anim 0228 - Crouching Block start
+229,Anim 0229 - Crouching Block end
+230,Anim 0230 - Crouching Block
+231,Anim 0231 - Crouching Block gethit
+232,Anim 0232 - Aerial Block
+240,Anim 0240 - Liedown
+241,Anim 0241 - Getup from Liedown
+242,Anim 0242 - Getup from Liedown
+243,Anim 0243 - Liedown no hitbox
+256,Anim 0256 - Standing High Gethit (Light)
+257,Anim 0257 - Standing High Gethit (Medium)
+258,Anim 0258 - Standing High Gethit (Hard)
+259,Anim 0259 - Standing Low Gethit (Light)
+260,Anim 0260 - Standing Low Gethit (Medium)
+261,Anim 0261 - Standing Low Gethit (Hard)
+262,Anim 0262 - Crouching Gethit (Light)
+263,Anim 0263 - Crouching Gethit (Medium)
+264,Anim 0264 - Crouching Gethit (Hard)
+271,Anim 0271 - Gethit while lying down
+274,Anim 0274 - Air Gethit high - light
+275,Anim 0275 - Air Gethit low - light
+276,Anim 0276 - Air Gethit high - medium
+277,Anim 0277 - Air Gethit low - medium
+278,Anim 0278 - Air Gethit high - hard
+279,Anim 0279 - Air Gethit low - hard/Trip
+280,Anim 0280 - Aerial Gethit Shallow Angle
+281,Anim 0281 - Aerial Gethit Horizontal
+282,Anim 0282 - Aerial Gethit Falling
+283,Anim 0283 - Aerial Gethit Falling
+284,Anim 0284 - Aerial Gethit Horizontal
+285,Anim 0285 - Aerial Gethit Shallow Angle
+287,Anim 0287 - Ground Impact
+288,Anim 0288 - Ground Bounce
+289,Anim 0289 - Ground Bounce
+290,Anim 0290 - Wallslammed (Light)
+291,Anim 0291 - Wallslammed (Medium)
+292,Anim 0292 - Wallslammed (Hard)
+298,Anim 0298 - Guardcrushed Vertical
+299,Anim 0299 - Guardcrushed Diagonal
+300,Anim 0300 - Guardcrushed Diagonal
+301,Anim 0301 - Guardcrushed Diagonal
+302,Anim 0302 - Guardcrushed Diagonal
+303,Anim 0303 - Guardcrushed Vertical
+
+464,Anim 0464 - falling - going up mirrored
+465,Anim 0465 - falling - middle mirrored
+466,Anim 0466 - falling - going down mirrored
+467,Anim 0467 - falling - going down
+468,Anim 0468 - falling - middle
+469,Anim 0469 - falling - going up
+470,Anim 0470 - falling - going up mirrored - larger collision
+471,Anim 0471 - falling - middle mirrored - larger collision
+472,Anim 0472 - falling - going down mirrored - larger collision
+473,Anim 0473 - falling - going down - larger collision
+474,Anim 0474 - falling - middle - larger collision
+475,Anim 0475 - falling - going up - larger collision
+476,Anim 0476 - Spinning Up
+477,Anim 0477 - Spinning Up+Forward
+478,Anim 0478 - Spinning Forward
+479,Anim 0479 - Spinning Down+Forward
+480,Anim 0480 - Spinning Down
+481,Anim 0481 - Spinning Back+Down
+482,Anim 0482 - Spinning Back
+483,Anim 0483 - Spinning Back+Up
+485,Anim 0485 - flying back towards a wall
+
+490 - 600 Special/Super Moves
+
+770,Anim 0770 - Arcana-specific special attack
+
+1280,Anim 1280 - Intro player
+1281,Anim 1281 - Intro player addons
+1282,Anim 1282 - Intro player addons
+1286,Anim 1286 - Intro vs story cpu
+1287,Anim 1287 - Intro vs story cpu addons
+1288,Anim 1288 - Intro vs story cpu addons
+1289,Anim 1289 - Intro vs story cpu addons
+1292,Anim 1292 - End pose transition
+1296,Anim 1296 - Winpose - 
+1298,Anim 1298 - Winpose addon
+1302,Anim 1302 - Winpose - last round - 
+1308,Anim 1308 - Winpose - last round - low life
+1314,Anim 1314 - Lose pose + getup
+
+1320,Anim 1320 - Time over - Draw
+1326,Anim 1326 - Time over - Lose
+1332,Anim 1332 - Time over - last round
+1338,Anim 1338 - Time over - last round alternate?
+
+1344,Anim 1344 - Lose - fall down
+1350,Anim 1356 - Lose - fall down
+1356,Anim 1356 - Lose - fall down special
+1357,Anim 1357 - Lose - fall down special addon
+1358,Anim 1358 - Lose - fall down special addon
+1359,Anim 1359 - Lose - fall down special addon
+1360,Anim 1360 - Lose - fall down special addon
+1361,Anim 1361 - Lose - fall down special addon
+1362,Anim 1362 - Lose - fall down special addon
+1363,Anim 1363 - Lose - fall down special addon
+1364,Anim 1364 - Lose - fall down special addon
+1365,Anim 1365 - Lose - fall down special addon
+1366,Anim 1366 - Lose - fall down special addon
+
+1371,Anim 1371 - Select screen idle?
+1372,Anim 1372 - Select screen chosen anim?
+1373,Anim 1373 - Select screen chosen last frame loop?
+
+1376,Anim 1376 - Special character intro
+
+1380,Anim 1380 - ?
+
+1798,Anim 1798 - Bhanri - chargable attack
+1799,Anim 1799 - Bhanri - charged attack
+
+1834,Anim 1834 - Gier - standing chargable attack
+1835,Anim 1835 - Gier - standing charged attack
+1837,Anim 1837 - Gier - crouching chargable attack
+1838,Anim 1838 - Gier - crouching charged attack
+1840,Anim 1840 - Gier - aerial chargable attack
+1841,Anim 1841 - Gier - aerial charged attack
+
+1942,Anim 1942 - Almacia - continuous dash fwd
+
+9112,Anim 0112 - Intro player
+9113,Anim 0113 - Intro cpu arcade
+9114,Anim 0114 - End pose transition
+9115,Anim 0115 - Winpose 
+9116,Anim 0116 - Winpose - low life
+9117,Anim 0117 - Winpose - last round
+9118,Anim 0118 - Winpose - last round - low life
+9119,Anim 0119 - Time over - draw
+9120,Anim 0120 - Time over - lose
+9121,Anim 0121 - Intro/Winpose addon
+9122,Anim 0122 - Intro/Winpose addon
+9123,Anim 0123 - Intro/Winpose addon
+9124,Anim 0124 - Intro/Winpose addon
+9125,Anim 0125 - Special ko
+9126,Anim 0126 - Intro/Winpose addon
+9127,Anim 0127 - Intro/Winpose addon

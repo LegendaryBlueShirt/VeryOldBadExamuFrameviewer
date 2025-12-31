@@ -1,0 +1,197 @@
+0,Standing
+1,Turning
+2,Crouch Turning
+3,Crouching
+4,Stand>Crouch Transition
+5,Crouch>Stand Transition
+6,Walk Forward
+7,Walk Back
+8,Jump Land
+
+16,Dash Forward
+17,Dash Stop
+18,Dash Back
+
+20,Floor Recovery
+22,Wall Recovery
+
+26,Air Recovery
+27,Air Recovery Forward
+28,Air Recovery Back
+
+32,Jump Start
+
+33,Jump Up
+
+34,jump fwd
+
+35,jump back
+
+36,jump up fall
+
+37,jump fwd fall
+
+38,jump back fall
+39,Super Jump Start
+40,super jump up
+
+41,super jump fwd
+
+42,super jump back
+
+43,double jump up
+
+44,double jump fwd
+
+45,double jump back
+
+46,jump up top
+
+47,jump fwd top
+
+48,air dash fwd
+
+49,air dash back
+
+50,air turn (?)
+
+51,jump back top
+
+64,Air flight + up
+
+65,Air flight + fwd+up
+
+66,Air flight + fwd
+
+67,Air flight + fwd+down
+
+68,Air flight + down
+
+69,Air flight + back+down
+
+70,Air flight + back
+
+71,Air flight + back+up
+
+72,Homing - fwd+up
+
+73,Homing - fwd
+
+74,Homing - fwd+down
+
+75,Homing - down+fwd
+
+76,Homing - down+bck
+
+77,Homing - bck+down
+
+78,Homing - bck
+
+79,Homing - bck+up
+
+96,Air flight start
+
+97,Ground flight start
+
+98,Ground flight + fwd start
+
+100,Crouch flight
+101,Crouch flight + back start
+102,Ground flight + back start
+103,Ground flight dash stop
+
+
+128,Standing Weak attack
+129,Standing Weak+fwd attack
+130,Crouching Weak attack
+131,Crouching Weak+fwd attack
+132,Standing Medium attack
+133,Standing Medium+fwd attack
+134,Crouching Medium attack
+135,Crouching Medium+fwd attack
+136,Standing Strong attack
+138,Crouching Strong attack
+144,Jumping Weak attack
+145,Jumping back+up Weak attack
+146,Jumping Medium attack
+147,Jumping back+up Medium attack
+148,Jumping Strong attack
+149,Jumping back+up Strong attack
+150,150-?
+151,Jumping fwd+dwn Strong attack
+
+159,Throw Attempt
+160,Throw Attempt Fwd
+162,Throw Teched
+163,Throw Success
+164,Throw Success Fwd
+165,Air Throw Attempt
+167,Air Throw Teched
+168,Air Throw Success
+
+172,Throw frame
+173,Throw Fwd frame
+176,Crouching Strong+fwd attack
+
+178,Standing Strong+fwd attack
+
+224,Standing Block start
+225,Standing Block end
+226,Standing Block
+227,Standing Block gethit
+228,Crouching Block start
+229,Crouching Block end
+230,Crouching Block
+231,Crouching Block gethit
+232,Aerial Block
+240,Liedown
+241,Getup from Liedown
+242,Getup from Liedown
+243,Liedown no hitbox
+
+256,Standing High Gethit (Light)
+257,Standing High Gethit (Medium)
+258,Standing High Gethit (Hard)
+269,Standing Low Gethit (Light)
+260,Standing Low Gethit (Medium)
+261,Standing Low Gethit (Hard)
+262,Crouching Gethit (Light)
+263,Crouching Gethit (Medium)
+264,Crouching Gethit (Hard)
+
+274,Single Frame Gethit
+275,Single Frame Gethit
+276,Single Frame Gethit
+277,Single Frame Gethit
+278,Single Frame Gethit
+279,Tripped Gethit, Hit Paused
+280,Aerial Gethit, Shallow Angle
+281,Aerial Gethit, Horizontal
+282,Aerial Gethit, Falling
+283,Aerial Gethit, Falling
+284,Aerial Gethit, Horizontal
+285,Aerial Gethit, Shallow Angle
+287,Ground Impact
+288,Ground Bounce
+289,Ground Bounce
+
+290,Wallslammed (Light)
+291,Wallslammed (Medium)
+292,Wallslammed (Hard)
+
+298,Guardcrushed, Vertical
+299,Guardcrushed, Diagonal
+300,Guardcrushed, Diagonal
+301,Guardcrushed, Diagonal
+302,Guardcrushed, Diagonal
+303,Guardcrushed, Vertical
+
+485,flying back towards a wall
+468,falling after bouncing off wall
+469,after bouncing off wall
+
+468 Falling from Tripped
+
+477-484 Diagup and Diag animations
+
+494-600 Special/Super Moves
